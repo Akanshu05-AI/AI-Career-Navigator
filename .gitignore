@@ -1,10 +1,29 @@
+# Virtual environment
 .venv/
 venv/
+
+# Environment variables
 .env
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
+
+# Testing cache
 .pytest_cache/
+.coverage
+
+# Generated vector database
 vector_store/
+
+# IDE settings
 .vscode/
+.idea/
+
+# Operating system files
 .DS_Store
-.streamlit/secrets.toml
+Thumbs.db
+
+# Logs
+*.log
